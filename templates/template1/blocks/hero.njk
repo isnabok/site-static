@@ -1,0 +1,67 @@
+<section class="{{ footprint.cls('hero') }} {{ footprint.variants.hero }}">
+  <div class="{{ footprint.cls('container') }}">
+    {% if footprint.variants.hero == 'hero-a' %}
+      <div class="{{ footprint.cls('hero-content') }}">
+        {% if block.title %}
+          <h1 class="{{ footprint.cls('hero-title') }}">{{ block.title }}</h1>
+        {% endif %}
+
+        {% if block.subtitle %}
+          <p class="{{ footprint.cls('hero-subtitle') }}">{{ block.subtitle }}</p>
+        {% endif %}
+
+        {% if block.buttonText and block.buttonUrl %}
+          <a href="{{ block.buttonUrl }}" class="{{ footprint.cls('button') }} {{ footprint.variants.button }}">{{ block.buttonText }}</a>
+        {% endif %}
+      </div>
+
+      {% if block.image %}
+      <div class="{{ footprint.cls('hero-image') }}">
+        <img src="{{ block.image }}" alt="{{ block.title or 'Hero image' }}">
+      </div>
+      {% endif %}
+    {% elif footprint.variants.hero == 'hero-b' %}
+      {% if block.image %}
+      <div class="{{ footprint.cls('hero-image') }}">
+        <img src="{{ block.image }}" alt="{{ block.title or 'Hero image' }}">
+      </div>
+      {% endif %}
+
+      <div class="{{ footprint.cls('hero-content') }}">
+        {% if block.title %}
+          <h1 class="{{ footprint.cls('hero-title') }}">{{ block.title }}</h1>
+        {% endif %}
+
+        {% if block.subtitle %}
+          <p class="{{ footprint.cls('hero-subtitle') }}">{{ block.subtitle }}</p>
+        {% endif %}
+
+        {% if block.buttonText and block.buttonUrl %}
+          <a href="{{ block.buttonUrl }}" class="{{ footprint.cls('button') }} {{ footprint.variants.button }}">{{ block.buttonText }}</a>
+        {% endif %}
+      </div>
+    {% else %}
+      <div class="{{ footprint.cls('hero-stack') }}">
+        <div class="{{ footprint.cls('hero-content') }}">
+          {% if block.title %}
+            <h1 class="{{ footprint.cls('hero-title') }}">{{ block.title }}</h1>
+          {% endif %}
+
+          {% if block.subtitle %}
+            <p class="{{ footprint.cls('hero-subtitle') }}">{{ block.subtitle }}</p>
+          {% endif %}
+
+          {% if block.buttonText and block.buttonUrl %}
+            <a href="{{ block.buttonUrl }}" class="{{ footprint.cls('button') }} {{ footprint.variants.button }}">{{ block.buttonText }}</a>
+          {% endif %}
+        </div>
+
+        {% if block.image %}
+        <div class="{{ footprint.cls('hero-image') }}">
+          <img src="{{ block.image }}" alt="{{ block.title or 'Hero image' }}">
+        </div>
+        {% endif %}
+      </div>
+    {% endif %}
+  </div>
+</section>

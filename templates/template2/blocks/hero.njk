@@ -1,0 +1,27 @@
+<section class="{{ footprint.cls('hero') }} hero-centered">
+  <div class="{{ footprint.cls('container') }} hero-inner">
+
+    <div class="hero-text">
+      {% if block.title %}
+        <h1>{{ block.title }}</h1>
+      {% endif %}
+
+      {% if block.subtitle %}
+        <p class="subtitle">{{ block.subtitle }}</p>
+      {% endif %}
+
+      {% if block.buttonText and block.buttonUrl %}
+        <a href="{{ block.buttonUrl }}" class="btn-primary">
+          {{ block.buttonText }}
+        </a>
+      {% endif %}
+    </div>
+
+    {% if block.image %}
+      <div class="hero-image">
+        <img src="{{ block.image }}" alt="{{ block.title }}">
+      </div>
+    {% endif %}
+
+  </div>
+</section>

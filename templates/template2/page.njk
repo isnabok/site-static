@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="{{ site.language | default('en') }}">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>{{ page.seo.title }}</title>
+  <meta name="description" content="{{ page.seo.description }}">
+  <meta name="robots" content="{{ page.seo.robots }}">
+
+  {% if site.url %}
+    <link rel="canonical" href="{{ site.url }}{{ page.urlPath }}">
+  {% endif %}
+
+  <link rel="stylesheet" href="/styles.css">
+</head>
+
+<body class="{{ footprint.cls('body') }} theme-2">
+
+<header class="{{ footprint.cls('header') }}">
+  <div class="{{ footprint.cls('container') }} header-inner">
+    <a href="/" class="{{ footprint.cls('logo') }}">{{ site.brandName }}</a>
+
+    <nav class="{{ footprint.cls('nav') }}">
+      {% for item in site.navigation %}
+        <a href="{{ item.url }}" class="{{ footprint.cls('nav-link') }}">{{ item.label }}</a>
+      {% endfor %}
+    </nav>
+  </div>
+</header>
+
+<main class="{{ footprint.cls('main') }}">
+  {{ blocksHtml | safe }}
+</main>
+
+<footer class="{{ footprint.cls('footer') }}">
+  <div class="{{ footprint.cls('container') }}">
+    <p>{{ site.footerText }}</p>
+  </div>
+</footer>
+
+</body>
+</html>

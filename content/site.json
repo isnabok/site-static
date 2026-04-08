@@ -1,0 +1,40 @@
+{
+  "site": {
+    "name": "Demo Site",
+    "brandName": "Demo Brand",
+    "domain": "demo.test",
+    "url": "https://demo.test",
+    "language": "en",
+    "template": "template2",
+    "footerText": "© Demo Brand",
+    "navigation": [
+      { "label": "Home", "url": "/" },
+      { "label": "About", "url": "/about/" }
+    ]
+  },
+  "pages": [
+    {
+      "title": "Home",
+      "slug": "/",
+      "seo": {
+        "title": "Home",
+        "description": "More about home"
+      },
+      "blocks": [
+        {
+          "type": "hero",
+          "title": "Welcome to Demo Brand",
+          "subtitle": "Static site generator MVP",
+          "buttonText": "Get Started",
+          "buttonUrl": "/about/",
+          "image": "/_assets/hero.webp"
+        },
+        {
+          "type": "article",
+          "title": "About this page",
+          "content": "<p>This page was generated from JSON + templates.</p>"
+        }
+      ]
+    }
+  ]
+}

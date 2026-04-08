@@ -1,0 +1,17 @@
+<section class="{{ footprint.cls('article') }} article-centered">
+  <div class="{{ footprint.cls('container') }}">
+
+    <div class="article-box">
+      {% if block.title %}
+        <h2>{{ block.title }}</h2>
+      {% endif %}
+
+      {% if block.content %}
+        <div class="content">
+          {{ block.content | safe }}
+        </div>
+      {% endif %}
+    </div>
+
+  </div>
+</section>

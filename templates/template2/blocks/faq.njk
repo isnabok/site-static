@@ -1,0 +1,16 @@
+<section class="{{ footprint.cls('faq') }} faq-modern">
+  <div class="{{ footprint.cls('container') }}">
+
+    {% if block.title %}
+      <h2>{{ block.title }}</h2>
+    {% endif %}
+
+    {% for item in block.items %}
+      <div class="faq-item">
+        <div class="question">{{ item.question }}</div>
+        <div class="answer">{{ item.answer }}</div>
+      </div>
+    {% endfor %}
+
+  </div>
+</section>

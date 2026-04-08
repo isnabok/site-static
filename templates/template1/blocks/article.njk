@@ -1,0 +1,13 @@
+<section class="{{ footprint.cls('article') }} {{ footprint.variants.article }}">
+  <div class="{{ footprint.cls('container') }}">
+    {% if block.title %}
+      <h2 class="{{ footprint.cls('article-title') }}">{{ block.title }}</h2>
+    {% endif %}
+
+    {% if block.content %}
+      <div class="{{ footprint.cls('article-content') }}">
+        {{ block.content | safe }}
+      </div>
+    {% endif %}
+  </div>
+</section>
